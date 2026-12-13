@@ -255,7 +255,7 @@ input[type="date"]::-webkit-calendar-picker-indicator{filter:invert(0.7);cursor:
       </div>
       <div class="cf">
         <label>Liga</label>
-        <input id="lg" value="NIEDERBAYERISCHE DART LIGA" oninput="upd()">
+        <input id="lg" value="4. Bezirksliga 1" oninput="upd()">
       </div>
       <div class="cf">
         <label>Datum</label>
@@ -410,10 +410,10 @@ input[type="date"]::-webkit-calendar-picker-indicator{filter:invert(0.7);cursor:
 <script>
 var CT=1, CR='heim';
 var T={
-  1:{lbl:'I. Mannschaft',  name:'TSV Pilsting I',   spot:'#ffcc44',dark:'#cc8800',grad:'linear-gradient(135deg,#ffe566 0%,#cc8800 50%,#ffcc33 100%)'},
-  2:{lbl:'II. Mannschaft', name:'TSV Pilsting II',  spot:'#77ee99',dark:'#1aaa44',grad:'linear-gradient(135deg,#99ffbb 0%,#22cc66 100%)'},
-  3:{lbl:'III. Mannschaft',name:'TSV Pilsting III', spot:'#cc2255',dark:'#881133',grad:'linear-gradient(135deg,#ee5577 0%,#881133 100%)'},
-  4:{lbl:'IV. Mannschaft', name:'TSV Pilsting IV',  spot:'#d4d4d4',dark:'#888888',grad:'linear-gradient(135deg,#f0f0f0 0%,#888888 50%,#cccccc 100%)'}
+  1:{lbl:'I. Mannschaft',  name:'TSV Pilsting I',   liga:'4. Bezirksliga 1',  spot:'#ffcc44',dark:'#cc8800',grad:'linear-gradient(135deg,#ffe566 0%,#cc8800 50%,#ffcc33 100%)'},
+  2:{lbl:'II. Mannschaft', name:'TSV Pilsting II',  liga:'5. Bezirksliga 10', spot:'#77ee99',dark:'#1aaa44',grad:'linear-gradient(135deg,#99ffbb 0%,#22cc66 100%)'},
+  3:{lbl:'III. Mannschaft',name:'TSV Pilsting III', liga:'5. Bezirksliga 8',  spot:'#cc2255',dark:'#881133',grad:'linear-gradient(135deg,#ee5577 0%,#881133 100%)'},
+  4:{lbl:'IV. Mannschaft', name:'TSV Pilsting IV',  liga:'5. Bezirksliga 10', spot:'#d4d4d4',dark:'#888888',grad:'linear-gradient(135deg,#f0f0f0 0%,#888888 50%,#cccccc 100%)'}
 };
 var MONATE=['Januar','Februar','M\u00e4rz','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
 
@@ -499,6 +499,7 @@ function sel(n){
     document.getElementById('t2').value=t.name;
   }
   document.getElementById('fl').textContent=t.lbl;
+  document.getElementById('lg').value=t.liga;
   renderLogos();
   upd();
 }
